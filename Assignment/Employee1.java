@@ -1,13 +1,13 @@
 package Assignment;
 
-public class Employee {
+public class Employee1 {
   
     String name;
     int id;
     double salary;
 
     // Parameterized Constructor
-    Employee(String name, int id, double salary) {
+    Employee1(String name, int id, double salary) {
 
         this.name= name;
         this.id= id;
@@ -23,8 +23,8 @@ public class Employee {
     }
     public static void main(String[] args) {
         // Creating two Employees objects
-        Employee e1=new Employee("Rupesh Adhikari", 219, 280000);
-        Employee e2=new Employee("BCA Nepal", 220, 2500000);
+        Employee1 e1=new Employee1("Rupesh Adhikari", 219, 280000);
+        Employee1 e2=new Employee1("BCA Nepal", 220, 2500000);
 
         // Displaying employee details
         e1.display();
