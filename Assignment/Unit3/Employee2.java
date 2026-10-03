@@ -1,4 +1,4 @@
-package Assignment;
+package Assignment.Unit3;
 
 import java.util.Scanner;
 
