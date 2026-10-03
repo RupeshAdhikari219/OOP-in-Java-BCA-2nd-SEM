@@ -19,7 +19,7 @@ public class Employee {
         System.out.println("Employee Name: " + name );
         System.out.println("Employee ID: " + id );
         System.out.println("Employee Salary: " + salary );
-
+        System.out.println();
     }
     public static void main(String[] args) {
         // Creating two Employees objects
