@@ -31,7 +31,7 @@ public class Bank {
 
     // Withdraw Method
     public void withdraw(double amount){
-        if(amount<0){
+        if(amount<=0){
             System.out.println("Invalid Amount");
         }
         else if(amount>balance){
