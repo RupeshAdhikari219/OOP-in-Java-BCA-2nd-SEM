@@ -1,3 +1,4 @@
+// Java program to demonstrate the use of parameterized constructor in a class rectangle.
 package Unit_3;
 
 public class Rectangle {

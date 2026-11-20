@@ -1,5 +1,7 @@
+// Design a class student with roll number, name, and marks of 6 subject.
+// Write methods to calculate total, percentage, division/grade
+// and display a detailed marksheet using constructor and method calls.
 package Unit_3;
-
 public class StudentDetails {
     int roll;
     String name;
@@ -12,7 +14,6 @@ public class StudentDetails {
             this.marks[i]=marks[i];
         }
     }
-
     // total marks
     int Total(){
         int total=0;
@@ -21,12 +22,10 @@ public class StudentDetails {
         }
         return total;
     }
-
     double Percentage(){
         double per=(Total())/6.0;
         return per;
     }
-
     void Division(){
         double per=Percentage();
         if(per<40){
@@ -45,7 +44,6 @@ public class StudentDetails {
             System.out.println("Division: Distinction");
         }   
     }
-
     void display(){
         System.out.println("Roll: " + " " + roll);
         System.out.println("Name: " + " " + name);
@@ -58,12 +56,9 @@ public class StudentDetails {
         System.out.println("Total Marks: " + " " + Total());
         System.out.println("Percentage: " + " " + Percentage());
     }
-
     public static void main(String[] args){
         int marks[] = {90,87,96,89,93,89};
         StudentDetails s1 = new StudentDetails(1,"Rupesh Adhikari",marks);
-
-
         s1.display();
         s1.Division();
     }

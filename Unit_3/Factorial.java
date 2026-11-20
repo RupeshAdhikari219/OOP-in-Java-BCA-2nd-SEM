@@ -1,3 +1,5 @@
+// write a programme in Java to find factorial of given number by using recursion.
+
 package Unit_3;
 
 import java.util.Scanner;

@@ -1,3 +1,10 @@
+/* create a class bank with private members: accountNumber, name, balance.
+   Implement:
+   1. Default and parameterized constructors.
+   2. Methods to deposit, withdraw and balance inquiry.
+   3. Validation for insufficient balance.
+   4. Demonstrate object creation and method innvocation.
+*/
 package Assignment.Unit3;
 
 public class Bank {
