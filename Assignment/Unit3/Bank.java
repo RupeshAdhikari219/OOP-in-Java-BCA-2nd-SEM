@@ -15,7 +15,7 @@ public class Bank {
     // Default constructor
     public Bank(){
         accountNumber = 101;
-        name = "BCA Nepal";
+        name = "Ramesh Khatiwadaa";
         balance = 1500000;
     }
 
@@ -65,7 +65,7 @@ public class Bank {
 
 
         // Creating an object using parameterized constructor
-        Bank b2 = new Bank(219, "Rupesh Adhikari", 50000);
+        Bank b2 = new Bank(219, "Ram Khatiwada", 500000);
         b2.balanceInquiry();
 
         // Withdrawing money
@@ -77,3 +77,4 @@ public class Bank {
         b2.balanceInquiry();
     }
 }
+ 
