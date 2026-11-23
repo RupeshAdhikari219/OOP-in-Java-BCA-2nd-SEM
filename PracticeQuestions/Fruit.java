@@ -34,12 +34,12 @@ class Orange extends Fruit {
     {
         super.eat();
         System.out.println("Mango are good in taste");
-        System.out.println("But Ai mango video will make ur time out");
+        System.out.println("But Ai mango video will over take your feed ");
     }
 }
 class Test {
     public static void main(String[] args){
-    Apple f1 = new Apple();
+    Fruit f1 = new Apple();
     f1.name = "Apple";
     f1.taste = "sweet";
     f1.size = "medium";
@@ -47,7 +47,7 @@ class Test {
     
     System.out.println();
     
-    Orange f2 = new Orange();
+    Fruit f2 = new Orange();
     f2.name = "Orange";
     f2.taste = "sweet";
     f2.size = "medium";
