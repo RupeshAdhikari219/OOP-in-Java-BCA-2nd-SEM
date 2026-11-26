@@ -1,8 +1,7 @@
-package Assignment.Unit3;
+// Write a program to demonstrate the concept of nested(inner) class 
+// accessing the outer class member from inner class.
 
-        // Write a program to demonstrate the concept of nested(inner) class accessing the outer class member from inner class.
-
-
+package Unit_3;
 public class NestedClass {
     
     //Outer class Member
