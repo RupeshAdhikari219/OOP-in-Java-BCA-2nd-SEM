@@ -12,9 +12,9 @@
  *    the area using length and breadth.
  * 7. Create objects of both subclasses and call their methods.
  */
-package Assignment.Unit4;
+package Unit_4;
 
-public abstract class Shape {
+public abstract class Shapes {
     abstract void calculateArea();
 
     void display()
@@ -22,7 +22,7 @@ public abstract class Shape {
         System.out.println("Calculating Area of Shape");
     }
 }
-class Circle extends Shape {
+class Circle extends Shapes {
     @Override 
     void calculateArea()
     {
@@ -32,7 +32,7 @@ class Circle extends Shape {
         System.out.println("Area of a Circle is" + " " + Area);
     }
 }
-class Rectangle extends Shape {
+class Rectangle extends Shapes {
     @Override 
     void calculateArea()
     {
@@ -46,10 +46,10 @@ class Rectangle extends Shape {
 class Main {
     public static void main(String[] args)
     {
-        Shape c = new Circle();
+        Shapes c = new Circle();
         c.calculateArea();
         System.out.println();
-        Shape r = new Rectangle();
+        Shapes r = new Rectangle();
         r.calculateArea();
     }
 }
