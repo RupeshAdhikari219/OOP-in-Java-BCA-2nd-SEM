@@ -1,3 +1,7 @@
+/*
+Question: Write a Java program to perform addition, subtraction,
+multiplication, and division of two numbers and display the results.
+*/
 package Unit_1;
 public class SimpleMathsDemo {
     public static void main(String[] args) {

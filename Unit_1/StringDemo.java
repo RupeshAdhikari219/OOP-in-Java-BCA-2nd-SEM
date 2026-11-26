@@ -1,3 +1,7 @@
+/*
+Question: Write a Java program to create a Vehicle class with data members: name, color, 
+price, model, and year. Create an object, initialize its attributes, and display the vehicle details.
+*/
 package Unit_1;
 
 public class StringDemo {

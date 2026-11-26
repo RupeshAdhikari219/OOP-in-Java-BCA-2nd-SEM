@@ -1,3 +1,7 @@
+/*
+Question: Write a Java program to demonstrate different data types and variables
+ in Java with appropriate values and display them.
+*/
 package Unit_1;
 public class VariablesDemo {
     public static void main(String[] args) {
