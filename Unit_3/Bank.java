@@ -5,7 +5,7 @@
    3. Validation for insufficient balance.
    4. Demonstrate object creation and method innvocation.
 */
-package Assignment.Unit3;
+package Unit_3;
 
 public class Bank {
     private int accountNumber;
