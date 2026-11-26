@@ -1,4 +1,17 @@
-package Assignment.Unit3;
+/*
+Question: Write a Java program to create a Student class that stores student details such as roll number, name, and marks obtained in five subjects.
+
+The program should:
+1. Use a parameterized constructor to initialize student details.
+2. Use the `this` keyword to distinguish instance variables from constructor parameters.
+3. Create a method to calculate the total marks obtained.
+4. Create a method to calculate the percentage.
+5. Create a method to calculate and display the grade based on the percentage.
+6. Create a method to display the complete student details, including subject-wise marks, total marks, percentage, and grade.
+
+Create an object of the Student class in the main() method and display the student's result.
+*/
+package Unit_3;
 
 public class Students {
     private int roll;
