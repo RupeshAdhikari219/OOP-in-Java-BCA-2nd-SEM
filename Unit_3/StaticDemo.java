@@ -1,6 +1,6 @@
 // Java program to demonstrate the use of static keyword
 
-package Assignment.Unit3;
+package Unit_3;
 
 public class StaticDemo {
     
