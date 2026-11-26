@@ -1,5 +1,5 @@
 // Java program to demonstrate the use of parameterized constructor
-package Assignment.Unit3;
+package Unit_3;
 
 public class Employee1 {
   
