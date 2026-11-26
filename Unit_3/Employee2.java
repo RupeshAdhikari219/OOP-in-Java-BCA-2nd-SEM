@@ -1,4 +1,14 @@
-package Assignment.Unit3;
+/*
+Question: Write a Java program to create an Employee class with data members name, employee ID, and salary.
+
+The program should:
+1. Use a parameterized constructor to initialize employee details.
+2. Use the `this` keyword to assign values to instance variables.
+3. Use the Scanner class to accept employee details from the user.
+4. Create a method to display the employee details.
+5. Create an object of the Employee class using the parameterized constructor and display the entered details.
+*/
+package Unit_3;
 
 import java.util.Scanner;
 
