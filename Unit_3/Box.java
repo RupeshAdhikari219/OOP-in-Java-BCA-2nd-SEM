@@ -5,7 +5,7 @@
     3. Single parameter constructor to create cube
 */
 
-package Assignment.Unit3;
+package Unit_3;
 
 public class Box {
     double length, breath, height;
