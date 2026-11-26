@@ -12,7 +12,7 @@ The program should:
 Demonstrate how two different child classes inherit properties and methods from a single parent class.
 */
 
-package Assignment.Unit4;
+package Unit_4;
 
 public class Animals {
     String name = "Animal";
