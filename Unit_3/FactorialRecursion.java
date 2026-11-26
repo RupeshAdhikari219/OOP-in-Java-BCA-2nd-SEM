@@ -1,4 +1,14 @@
-package Assignment.Unit3;
+/*
+Question: Write a Java program to find the factorial of a given number using recursion.
+
+The program should:
+1. Create a recursive method named factorial() that accepts an integer as an argument.
+2. Use a base condition to return 1 when the number is 0 or 1.
+3. Calculate the factorial by calling the factorial() method recursively.
+4. Use the Scanner class to accept a number from the user.
+5. Display the factorial of the entered number.
+*/
+package Unit_3;
 
 import java.util.Scanner;
 public class FactorialRecursion {
