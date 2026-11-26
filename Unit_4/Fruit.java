@@ -5,7 +5,7 @@
     Override the eat() method in both child classes to describe each fruit.
     Create objects and call their methods.
 */
-package PracticeQuestions;
+package Unit_4;
 
 public class Fruit {
     String name;
