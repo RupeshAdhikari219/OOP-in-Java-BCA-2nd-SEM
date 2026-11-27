@@ -21,12 +21,12 @@ void displayDetails(){
     System.out.println(name + " " + salary);
 }
 }
-class Manager extends Employee{
+class Managers extends Employee{
     String department = "IT";
 
     public static void main(String[] args){
 
-        Manager m1 = new Manager();
+        Managers m1 = new Managers();
         m1.displayDetails();
         System.out.println(m1.department);
     }
