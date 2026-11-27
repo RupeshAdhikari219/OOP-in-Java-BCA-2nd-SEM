@@ -34,7 +34,8 @@ class Manager extends OverRide {
     {
         super.display();
     }
-
+}
+class OverRideMain {
     public static void main(String[] args) {
         OverRide e = new Manager();
         e.Ename = "Rupesh Adhikari";

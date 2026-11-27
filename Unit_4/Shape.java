@@ -27,7 +27,7 @@ class Square extends Shape{
         System.out.println("It is a Square Shape");
     }
 }
-class Demo {
+class DemoShape {
     public static void main(String[] args) {
         Shape r = new Square();
         r.draw();

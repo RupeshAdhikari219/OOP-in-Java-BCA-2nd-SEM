@@ -37,7 +37,7 @@ class Orange extends Fruit {
         System.out.println("But Ai mango video will over take your feed ");
     }
 }
-class Test {
+class TestFruit {
     public static void main(String[] args){
     Fruit f1 = new Apple();
     f1.name = "Apple";

@@ -30,7 +30,8 @@ class Car extends Vehicle{
     void displayCar(){
         System.out.println(model + " " + price);
     }
-
+}
+class Main {
     public static void main(String[] args){
 
         Car c1 = new Car();

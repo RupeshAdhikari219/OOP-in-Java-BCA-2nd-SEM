@@ -25,7 +25,7 @@ class Khalti implements Payment{
         System.out.println("Payment made through Khalti");
     }
 }
-class Main {
+class MainPayment {
 public static void main(String[] args){
     Payment r = new Esewa();
     r.makePayment();
