@@ -21,14 +21,14 @@ public class Animals {
         System.out.println(name);
     }
 }
-class Dog extends Animals{
+class Dogs extends Animals{
     String sound = "Bark";
 
     void displayDog(){
         System.out.println(sound);
     }
 }
-class Cat extends Animals{
+class Cats extends Animals{
     String sound = "Meow";
 
     void displayCat(){
@@ -37,11 +37,11 @@ class Cat extends Animals{
 }
 class TestAnimals{
     public static void main(String[] args){
-        Dog d1 = new Dog();
+        Dogs d1 = new Dogs();
         d1.displayAnimal();
         d1.displayDog();
 
-        Cat c1 = new Cat();
+        Cats c1 = new Cats();
         c1.displayAnimal();
         c1.displayCat();
     }
