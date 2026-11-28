@@ -13,5 +13,6 @@ public class NullPointerExceptionDemo {
         catch (NullPointerException e) {
             System.out.println("\nNull cant be created");
         }
+        System.out.println("Program Completed");
     }
 }
