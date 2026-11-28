@@ -2,7 +2,7 @@ package Unit_4;
 
 // Q. Write a Java program to demonstrate the use of the super keyword to access parent class variables.
 
-class UniversityDemo {
+class SuperUniversity {
     String name = "This is a University";
 
     void showUniversityDetails() {
@@ -10,7 +10,7 @@ class UniversityDemo {
     }
 }
 
-class CollegeDemo extends UniversityDemo {
+class SuperCollege extends SuperUniversity {
     String name = "This is a College";
 
     @Override
@@ -20,10 +20,10 @@ class CollegeDemo extends UniversityDemo {
     }
 }
 
-public class SuperVariableDemo {
+public class SuperVariableAccessDemo {
     public static void main(String[] args) {
 
-        CollegeDemo obj = new CollegeDemo();
+        SuperCollege obj = new SuperCollege();
 
         obj.showUniversityDetails();
     }
