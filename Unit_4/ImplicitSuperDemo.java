@@ -20,6 +20,6 @@ class BikeDemo extends VehicleDemo {
 public class ImplicitSuperDemo {
     public static void main(String[] args) {
 
-        BikeDemo obj = new BikeDemo(10);
+        new BikeDemo(10);
     }
 }
