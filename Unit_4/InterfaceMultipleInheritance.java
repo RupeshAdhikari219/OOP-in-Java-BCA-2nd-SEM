@@ -2,15 +2,15 @@ package Unit_4;
 
 // Q. Write a Java program to demonstrate multiple inheritance using interfaces.
 
-interface CameraDevice {
+interface CameraInterface {
     void takePhoto();
 }
 
-interface MusicPlayerDevice {
+interface MusicInterface {
     void playMusic();
 }
 
-class SmartphoneDemo implements CameraDevice, MusicPlayerDevice {
+class SmartphoneInterfaceDemo implements CameraInterface, MusicInterface {
 
     public void takePhoto() {
         System.out.println("Taking Photo");
@@ -21,12 +21,12 @@ class SmartphoneDemo implements CameraDevice, MusicPlayerDevice {
     }
 }
 
-public class MultipleInheritanceDemo {
+public class InterfaceMultipleInheritance {
     public static void main(String[] args) {
 
-        SmartphoneDemo obj = new SmartphoneDemo();
+        SmartphoneInterfaceDemo phone = new SmartphoneInterfaceDemo();
 
-        obj.takePhoto();
-        obj.playMusic();
+        phone.takePhoto();
+        phone.playMusic();
     }
 }
