@@ -1,3 +1,8 @@
+/* Question:
+    Write a Java program to demonstrate method overriding 
+    and runtime polymorphism using Vehicle, Car, and 
+    Bike classes.
+*/
 package Unit_4;
 
 public class Vechile {
@@ -12,7 +17,7 @@ class Car extends Vechile {
         System.out.println("Car Starts with a Key");
     }
 }
-class Bike extends Vechile {
+class Bikes extends Vechile {
     void Start()
     {
         System.out.println("Bike Starts with a Self-Start button");
@@ -22,7 +27,7 @@ class Display {
     public static void main(String[] args) {
         Vechile v1 = new Car();
         v1.Start();
-        Vechile v2 = new Bike();
+        Vechile v2 = new Bikes();
         v2.Start();
         
     }
