@@ -2,13 +2,13 @@ package Unit_4;
 
 // Q. Write a Java program to demonstrate method overriding and runtime polymorphism using Vehicle, Car, and Bike classes.
 
-class VehicleDemo {
+class RuntimeVehicle {
     void startVehicle() {
         System.out.println("Vehicle is Starting");
     }
 }
 
-class CarDemo extends VehicleDemo {
+class RuntimeCar extends RuntimeVehicle {
 
     @Override
     void startVehicle() {
@@ -16,7 +16,7 @@ class CarDemo extends VehicleDemo {
     }
 }
 
-class BikeDemo extends VehicleDemo {
+class RuntimeBike extends RuntimeVehicle {
 
     @Override
     void startVehicle() {
@@ -24,13 +24,13 @@ class BikeDemo extends VehicleDemo {
     }
 }
 
-public class VehiclePolymorphismDemo {
+public class VehicleRuntimePolymorphism {
     public static void main(String[] args) {
 
-        VehicleDemo obj1 = new CarDemo();
+        RuntimeVehicle obj1 = new RuntimeCar();
         obj1.startVehicle();
 
-        VehicleDemo obj2 = new BikeDemo();
+        RuntimeVehicle obj2 = new RuntimeBike();
         obj2.startVehicle();
     }
 }
