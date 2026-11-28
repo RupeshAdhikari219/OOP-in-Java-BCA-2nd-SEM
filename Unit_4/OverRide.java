@@ -28,7 +28,7 @@ public class OverRide {
         System.out.println("email: "+ " " + email);
     }
 }
-class Manager extends OverRide {
+class Managers extends OverRide {
     @Override 
     void display()
     {
@@ -37,7 +37,7 @@ class Manager extends OverRide {
 }
 class OverRideMain {
     public static void main(String[] args) {
-        OverRide e = new Manager();
+        OverRide e = new Managers();
         e.Ename = "Rupesh Adhikari";
         e.Address = "Jhapa-5";
         e.age = 19;
