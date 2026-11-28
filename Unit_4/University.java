@@ -31,7 +31,7 @@ class Child extends University{
         System.out.println(super.name);
     }
 }
-class Test{
+class Tests{
     public static void main(String[] args) {
         Child c1 = new Child();
         c1.showDetails();

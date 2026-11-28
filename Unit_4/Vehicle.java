@@ -23,7 +23,7 @@ public class Vehicle {
     }
 }
 
-class Car extends Vehicle{
+class Cars extends Vehicle{
     String model = "Fortuner";
     double price = 50000;
 
@@ -31,11 +31,9 @@ class Car extends Vehicle{
         System.out.println(model + " " + price);
     }
 }
-class Main {
+class TestMain {
     public static void main(String[] args){
-
-        Car c1 = new Car();
-
+        Cars c1 = new Cars();
         c1.displayCar();
         c1.displayVehicle();
     }
