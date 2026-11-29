@@ -25,5 +25,8 @@ public class MarksDemo {
         catch (InvalidMarksException e) {
             System.out.println(e.getMessage());
         }
+        finally{
+            System.out.println("End of Program");
+        }
     }
 }
