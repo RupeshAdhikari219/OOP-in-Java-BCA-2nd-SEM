@@ -1,20 +1,23 @@
 package Unit_6;
+
+// Q. Write a Java program to write data into a file using the FileWriter class.
+
 import java.io.*;
 
 public class fileWriter {
     public static void main(String[] args) {
-        try{
+        try {
             FileWriter f = new FileWriter("Example.txt");
-            try{
-                f.write("Java programming is the best language");
+
+            try {
+                f.write("Java programming is my subject");
             }
-            finally{
+            finally {
                 f.close();
             }
             System.out.println("Succesfully Data wrote in a file");
         }
-        catch (IOException e)
-        {
+        catch (IOException e) {
             System.out.println(e);
         }
     }
